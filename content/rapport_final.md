@@ -27,7 +27,8 @@ Toutes les étapes ont été réalisés dans le Modeleur QGIS :
 
 ### Résultats
 1) Distribution spatiale des futurs lacs proglaciaires
-<img width="1986" height="1396" alt="image" src="https://github.com/user-attachments/assets/16d5104a-09c8-4547-95a8-24dabb5b7158" />
+
+![Distribution spatiale des futurs lacs proglaciaires](https://github.com/user-attachments/assets/16d5104a-09c8-4547-95a8-24dabb5b7158)
 
 Cette carte présente la superficie des N = 93 futurs lacs proglaciaires à l'échelle du bassin versant du complexe de la Grande Dixence. 
 D'un point de vue spatial, on observe deux zones de concentration principales : 
