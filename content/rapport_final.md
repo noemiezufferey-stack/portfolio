@@ -26,3 +26,33 @@ Toutes les étapes ont été réalisés dans le Modeleur QGIS :
 4. Le schéma complet du Modeleur est en annexe.
 
 ### Résultats
+1) Distribution spatiale des futurs lacs proglaciaires 
+[Projet_Dixence_Noemie_Zufferey.pdf](https://github.com/user-attachments/files/37096210/Projet_Dixence_Noemie_Zufferey.pdf)
+Cette carte présente la superficie des N = 93 futurs lacs proglaciaires à l'échelle du bassin versant du complexe de la Grande Dixence. 
+D'un point de vue spatial, on observe deux zones de concentration principales : 
+* Le glacier d'Otemma et le Val d'Arolla
+* Le fond du Val d'Anniviers
+Ces regroupements s'expliquent par la présence de nombreux glaciers de taille importante dans ces secteurs de haute altitude.
+On constate également que la majorité des lacs prédits se situent à proximité du périmètre défini mais pas directement à l'intérieur. 
+
+2) Analyse exploratoire et retour sur les hypothèses 
+<img width="3000" height="1800" alt="eda_dixence" src="https://github.com/user-attachments/assets/55deea5f-38be-4bbe-b38f-180737a42a52" />
+L'analyse exploratoire permet de tester les hypothèses initiales: on remarque que seules la profondeur er la pente présentent une corrélation linéaire suffisante avec la superficie des cuvettes, à l'inverse l'altitude et la superficie du glacier initial ne joue pas de rôle.
+
+3) Régression spatialisée
+Un modèle de régression linéaire ordinaire (OLS) a été ajusté sur les N = 93 cuvettes sous-glaciaires pour prédire le log 10 de leur superficie ($\log_{10}(\text{Surface [m²]})$), ces prédiction son ensuite été cartopgraphiés sur la zone d'étude. Le modèle présente un R2 = 0.55 ce qui explique que les deux variables topographiques profondeur et pente sont les seules explicatives, les 45% restants s'expliquent par d'autres facteurs pas pris en compte dans le modèle.
+Le RMSE = 0,41, n'est pas directement exploitable car en raison du travail avec le log10 celui représente en réalité un facteur multiplicatif de 2.57, ce qui signifie que la superficie prédite par le modèle d'un lac peut s'écarter d'un facteur 2,6 de celui calculé par soustraction du MNT et du lit rocheux, ce qui donne un ordre de grandeur relativement fiable.
+Les intervalles de prédiction à 95% (IP 95%) ont été retenus plutôt que les intervalles de confiance car celui-ci ne quantifie que l'incertitude sur la tendance moyenne alors que l'IP 95% présente la marge d'erreur associée à chaque futur lac.
+La largeur de l'IP 95 varie entre 1,6 et 1,8, réajusté en log 10 cela représente une variation entre 40 et 63, cela signifie que la surface réelle d'un futur lac peut varier d'un facteur 40 à 60 entre le scénario minimum et maximum, ce qui signifie une incertitude d'environ 6 à 8x plus ou moins. Cela nous amène au fait que le modèle donne un très bon ordre de grandeur relatif mais l'incertitude absolue est trop large pour prédire la surface exact des lacs, un modèle physique plus poussé avec d'autres paramètres serait nécessaire.
+Enfin, nous constatons selon les résidus, que les erreurs sont globalement bien réparties autour de zéro et quelles sont légèrement plus marquées pour les plus grandes dépressions.
+
+### Données et métadonnées 
+
+
+### Déclaration sur l'usage de l'IA 
+L'intelligence artificielle (Gemini) a été utilisée pour retrouver les informations dans le cours ainsi que pour la rédaction des codes et la résolution des erreurs. Elle a également été utilisée pour des précisions théoriques notamment pour tout ce qui concerne l'analyse des résultats avec R2, RMSE, incertitudes et résidus. Enfin, celle-ci a été utilisée pour une relecture grammaticale et orthographique des différentes sections écrites du projet. 
+
+
+
+
+
