@@ -36,7 +36,7 @@ Ces regroupements s'expliquent par la présence de nombreux glaciers de taille i
 On constate également que la majorité des lacs prédits se situent à proximité du périmètre défini mais pas directement à l'intérieur. 
 
 2) Analyse exploratoire et retour sur les hypothèses 
-<img width="3000" height="1800" alt="eda_dixence" src="https://github.com/user-attachments/assets/55deea5f-38be-4bbe-b38f-180737a42a52" />
+![Analyse exploratoire](https://github.com/user-attachments/assets/55deea5f-38be-4bbe-b38f-180737a42a52)
 L'analyse exploratoire permet de tester les hypothèses initiales: on remarque que seules la profondeur er la pente présentent une corrélation linéaire suffisante avec la superficie des cuvettes, à l'inverse l'altitude et la superficie du glacier initial ne joue pas de rôle.
 
 3) Régression spatialisée
