@@ -12,9 +12,9 @@ L'hypothèse principale était que la profondeur moyenne de la dépression et la
 | Donnée | Source & lien public | Format / Résolution | Incertitude de mesure |
 | :--- | :--- | :--- | :--- |
 | **MNT (`swissALTI3D`)** | [swisstopo](https://www.swisstopo.admin.ch/fr/modele-altimetrique-swissalti3d) | Raster (0.5 m / 2 m) | ±0.5 m à ±1–3 m en haute montagne |
-| **Lit rocheux (`SwissBEDROCK`)** | [swisstopo](https://www.swisstopo.admin.ch/fr/swissbedrock) | Raster | `[± ... m selon la zone glaciaire]` |
+| **Lit rocheux (`SwissBEDROCK`)** | [swisstopo](https://www.swisstopo.admin.ch/fr/swissbedrock) | Raster | - |
 | **Vecteurs (`swissTLM3D`)** | [swisstopo](https://www.swisstopo.admin.ch/fr/modele-du-paysage-swisstlm3d) | Vecteur (lignes / polygones) | ±0.2 m à ±1.5 m (planimétrie) |
-| **Inventaire des glaciers (SGI)** | [GLAMOS](https://www.glamos.ch/) | Vecteur (polygones) | `[± ... % sur la surface glaciaire]` |
+| **Inventaire des glaciers (SGI)** | [GLAMOS](https://www.glamos.ch/) | Vecteur (polygones) | - |
 | **Ouvrages hydroélectriques (WASTA 2025)** | [OFEN](https://www.bfe.admin.ch/) | Vecteur (points / lignes) | Précision cadastrale / schématique |
 
 ### Chaîne de pré-traitement 
