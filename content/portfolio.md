@@ -27,7 +27,7 @@
 | Compétence 1 |PHYSGLOB-2|Exercices et examen |Copie d'exmens et cahier de notes pour les exercices|
 | Compétence 2  |GEOMORII-1|Carte réalisée pendant le camp |Rapport avec la carte rendu après le camp|
 |  Compétence 3 |CAMPTERRENVI-3|Poster de rapport d'excursion |Image des posters  |
-|  Compétence 4 (hors cursus) |  |  |  |
+|  Compétence 4 (hors cursus) |Encadrement de leçon pour des enfants|Monitrice de ski|Formation JS|
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
