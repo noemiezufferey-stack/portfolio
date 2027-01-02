@@ -47,7 +47,7 @@ La largeur de l'IP 95 varie entre 1,6 et 1,8, réajusté en log 10 cela représe
 Enfin, nous constatons selon les résidus, que les erreurs sont globalement bien réparties autour de zéro et quelles sont légèrement plus marquées pour les plus grandes dépressions.
 
 ### Données et métadonnées 
-
+https://unils-my.sharepoint.com/:u:/r/personal/noemie_zufferey_1_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnoemie%5Fzufferey%5F1%5Funil%5Fch%2FDocuments%2FDocuments%2FGeoinformatique%5FII%2FZufferey%5FNoemie%5FProjet%5FGeoinformatique%2Ezip&parent=%2Fpersonal%2Fnoemie%5Fzufferey%5F1%5Funil%5Fch%2FDocuments%2FDocuments%2FGeoinformatique%5FII&share=cQo5O%2D%5FBT%5FFmSro5ZFOf80iMEgUDaD1y7KWTp0XnY%2DK9CJz%2DQg
 
 ### Déclaration sur l'usage de l'IA 
 L'intelligence artificielle (Gemini) a été utilisée pour retrouver les informations dans le cours ainsi que pour la rédaction des codes et la résolution des erreurs. Elle a également été utilisée pour des précisions théoriques notamment pour tout ce qui concerne l'analyse des résultats avec R2, RMSE, incertitudes et résidus. Enfin, celle-ci a été utilisée pour une relecture grammaticale et orthographique des différentes sections écrites du projet. 
